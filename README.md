@@ -84,8 +84,6 @@ The STM32 should now boot directly from its internal flash and execute the newly
 
 ## Bill Of Materials
 
-# Project Bill of Materials (BOM)
-
 | # | Component / Item | Specifications | Qty. | Price (USD) |
 |---:|---|---|---:|---:|
 | 1 | JLCPCB Fabrication & Assembly | PCB manufacturing and assembly | 1 order | $203.86 |
